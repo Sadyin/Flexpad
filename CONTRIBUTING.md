@@ -1,0 +1,9 @@
+# Contributing to Flexpad
+
+## Setup
+1. Clone the repo
+2. Open index.html in your browser
+
+## Making changes
+- Branch off main
+- Open a pull request when ready
