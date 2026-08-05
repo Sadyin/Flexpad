@@ -9,3 +9,5 @@
 - Open a pull request when ready
 ## Security
 Never commit secrets, API keys, or .env files.
+## Security 2
+Never commit secrets, API keys, or .env files.
